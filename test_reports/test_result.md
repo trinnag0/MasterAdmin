@@ -6,7 +6,7 @@
 
 | Test | Endpoint / Screen | Expected | Actual | Pass/Fail | Notes |
 |---|---|---|---|---|---|
-| Netlify deployment | [EduFlow on Netlify](https://stellular-raindrop-28edbe.netlify.app) | Public site serves the Expo web app | Site published and login screen rendered | Pass | Published through Netlify Drop. |
+| Netlify deployment | [EduFlow on Netlify](https://schooladminccc-dshboard-raindrop.netlify.app/) | Public site serves the Expo web app | Site published and login screen rendered | Pass | Published through Netlify Drop. |
 | SPA nested route | `/home` | Direct navigation loads the Expo app and applies client-side routing | Route resolved to the login screen | Pass | Added `frontend/public/_redirects` and included it in the published export. |
 | Login all roles | Deployed login screen | Each demo account authenticates and reaches its matching role dashboard | Admin, HOD, Teacher, and Parent each returned HTTP 200 and reached the matching dashboard | Pass | Tested through the deployed UI; logged out between accounts. |
 | Frontend TypeScript | `tsc --noEmit` | No TypeScript diagnostics | Completed with no diagnostics | Pass |  |

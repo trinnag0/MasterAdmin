@@ -3,6 +3,12 @@
 EduFlow is a school administration app for managing day-to-day operations across
 administrators, heads of department, teachers, and parents.
 
+## Live demo
+
+The frontend is deployed on Netlify: [Open EduFlow](https://schooladminccc-dshboard-raindrop.netlify.app/).
+The live frontend uses a hosted preview backend; the local backend setup below
+is for development.
+
 ## Features
 
 - Role-based sign-in and dashboards
