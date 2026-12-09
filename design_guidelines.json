@@ -1,0 +1,158 @@
+{
+  "app_name": "EduFlow",
+  "personality": "1 iOS-Native Clean",
+  "personality_one_liner": "A calm, highly readable, and deeply trustworthy interface designed for educators and parents, using soft forest greens and warm off-whites to avoid the generic SaaS aesthetic.",
+  "color": {
+    "surface": "#F5F6F8",
+    "onSurface": "#101828",
+    "surfaceSecondary": "#FFFFFF",
+    "onSurfaceSecondary": "#475467",
+    "surfaceTertiary": "#EAECF0",
+    "onSurfaceTertiary": "#344054",
+    "surfaceInverse": "#1D2939",
+    "onSurfaceInverse": "#FFFFFF",
+    "brand": "#0F5132",
+    "brandPrimary": "#198754",
+    "onBrandPrimary": "#FFFFFF",
+    "brandSecondary": "#D1E7DD",
+    "onBrandSecondary": "#0F5132",
+    "brandTertiary": "#E8F5E9",
+    "onBrandTertiary": "#198754",
+    "success": "#039855",
+    "onSuccess": "#FFFFFF",
+    "warning": "#F79009",
+    "onWarning": "#FFFFFF",
+    "error": "#D92D20",
+    "onError": "#FFFFFF",
+    "info": "#344054",
+    "onInfo": "#FFFFFF",
+    "border": "#EAECF0",
+    "borderStrong": "#D0D5DD",
+    "divider": "#F2F4F7"
+  },
+  "typography": {
+    "displayFontFamily": "Plus Jakarta Sans",
+    "textFontFamily": "Plus Jakarta Sans",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Generous vertical breathing room. Cards fill horizontal space (single column 100% minus padding, or 2-column with flexWrap and space-between). Sticky CTA with safe-area padding.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow_tier": "1",
+  "navigation": "bottom_tabs",
+  "icon_set": "Phosphor",
+  "glassmorphism": {
+    "enabled": true,
+    "do's": [
+      "Use on bottom tab bar.",
+      "Use on sticky headers over scrolling lists (like student attendance).",
+      "Use on featured cards over hero imagery."
+    ],
+    "dont's": [
+      "Never on standard list rows or form inputs.",
+      "Never blur body text regions."
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-glass-effect",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Login",
+      "purpose": "Role-based entry point to the system.",
+      "states": {
+        "loading": "Spinner over disabled form.",
+        "empty": "N/A",
+        "error": "Inline text below inputs."
+      },
+      "layout": "Hero image taking upper 60% of the screen. Apply a top-to-bottom gradient scrim (transparent to surfaceInverse) so the bottom 40% is dark and readable. Place role selection (Segmented Control) and Login form in the dark section with onSurfaceInverse text."
+    },
+    {
+      "name": "Admin Dashboard",
+      "purpose": "High-level overview of school operations, budgets, and staff.",
+      "states": {
+        "loading": "Skeleton cards.",
+        "empty": "N/A",
+        "error": "Retry button centered on screen."
+      },
+      "layout": "Sticky glass header. Top section: KPI summary cards in a 2-column grid. Middle section: Quick actions horizontal scroll (Broadcast alert, Budgets). Bottom section: Teacher attendance summary list. Use surfaceSecondary for cards on a surface background."
+    },
+    {
+      "name": "Teacher Attendance Roster",
+      "purpose": "Fast, error-free attendance marking for a specific class.",
+      "states": {
+        "loading": "Skeleton list rows.",
+        "empty": "Illustration of empty classroom with 'No students assigned'.",
+        "error": "Error message with 'Retry' to fetch roster."
+      },
+      "layout": "Sticky glass header with Class Name & Date. Scrollable list of students. Each row: Avatar, Name, and a 3-way status picker (Present/Absent/Late) using chips. Sticky 'Save Attendance' primary CTA anchored at the bottom (safe area), sitting over a glass or solid surface base so content scrolls behind it."
+    },
+    {
+      "name": "Parent Dashboard",
+      "purpose": "Keep parents informed of attendance, fees, and messages.",
+      "states": {
+        "loading": "Skeleton layout.",
+        "empty": "N/A",
+        "error": "Retry button."
+      },
+      "layout": "Child profile summary at top (brandTertiary tinted card). Below, a Fee Status card highlighting next invoice with a prominent CTA. Bottom section: Recent messages/alerts displayed as a compact list."
+    }
+  ],
+  "images": {
+    "login_hero": {
+      "url": "https://images.pexels.com/photos/18145430/pexels-photo-18145430.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Contemporary university building in Truro, Nova Scotia with sleek glass architecture."
+    },
+    "empty_attendance": {
+      "url": "https://images.unsplash.com/photo-1740635341299-3b8e3490f546?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMGNsYXNzcm9vbSUyMGRlc2t8ZW58MHx8fHwxNzg1MTQzMDYzfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "A classroom filled with lots of desks and chairs"
+    },
+    "empty_fees": {
+      "url": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxib29rcyUyMGFuZCUyMG5vdGVib29rJTIwY2xvc2UlMjB1cHxlbnwwfHx8fDE3ODUxNDMwNjN8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "pile of books beside white printer paper"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Ensure 'Plus Jakarta Sans' is used throughout with a maximum font weight of 500. Use font sizes to establish hierarchy, not bold weights.",
+    "No blue or purple colors whatsoever. The app relies on a trustworthy deep forest green palette (brand: #0F5132) with warm off-whites.",
+    "Implement the gradient scrim pattern exactly as specified over the `login_hero` image to ensure text readability.",
+    "For the Attendance Roster, the 'Save Attendance' CTA MUST be sticky at the bottom of the screen, floating above the scrolling list.",
+    "All status indicators (Present/Absent/Late) should use clearly differentiated but non-clashing colors, mapping to success, error, and warning tokens.",
+    "Ensure the bottom tab bar uses glassmorphism where supported, falling back to a solid `surfaceSecondary` on low-end Android."
+  ],
+  "haptics": {
+    "primary_button_press": "impactLight",
+    "attendance_status_toggle": "selection",
+    "tab_change": "selection",
+    "error_state": "notificationError",
+    "success_save": "notificationSuccess"
+  }
+}
